@@ -20,6 +20,7 @@ exp1_boolean_min_tb.v	Verilog testbench
 exp1_boolean_min.vcd	VCD waveform dump generated during simulation
 
 ## Verilog Program
+<img width="1917" height="1078" alt="Screenshot 2026-11-21 110458" src="https://github.com/user-attachments/assets/9f688180-42de-4006-8fc8-e83cf1cd039f" />
 
 
 
@@ -27,6 +28,7 @@ exp1_boolean_min.vcd	VCD waveform dump generated during simulation
 
 
 
+<img width="1917" height="1078" alt="Screenshot 2026-11-21 110710" src="https://github.com/user-attachments/assets/898f9527-2295-4b45-8140-9e23c394e397" />
 
 
 
@@ -84,6 +86,7 @@ was minimized to F=B'D'+BD.
 and successfully implemented using Verilog HDL.
 
 ## OUTPUT
+<img width="1917" height="1020" alt="Screenshot 2026-11-30 115112" src="https://github.com/user-attachments/assets/97a8b5a4-9f99-45c9-8311-be63504bff7a" />
 
 
 
